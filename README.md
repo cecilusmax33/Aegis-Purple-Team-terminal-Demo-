@@ -100,8 +100,6 @@ The artwork below is already in this repository under `src/public/assets/` (uplo
 
 <p align="center"><img src="src/public/assets/cyber-merger.jpeg" alt="Cyber merger artwork" width="640" /></p>
 
-<p align="center"><img src="src/public/assets/market-map.png" alt="Market map artwork" width="640" /></p>
-
 <p align="center"><img src="src/public/assets/Aegis%20Terminal%20Tool3-Example_ve9k2eve9k2eve9k.png" alt="Tool screenshot - recon" width="640" /></p>
 
 <p align="center"><img src="src/public/assets/tool4%20Gemini_Generated_Image_ve9k2eve9k2eve9k.png" alt="Tool screenshot - Wireshark simulator" width="640" /></p>
