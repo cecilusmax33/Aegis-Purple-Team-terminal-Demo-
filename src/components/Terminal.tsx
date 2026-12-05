@@ -432,6 +432,9 @@ const Terminal: React.FC<TerminalProps> = ({
   return (
     <div className={`w-full md:w-2/3 flex flex-col h-3/5 md:h-full ${activeStyles.bg} border-r ${activeStyles.border} relative overflow-hidden font-sans shadow-2xl`}>
       <div className="bg-[#242424] flex text-[10px] h-10 border-b border-black/60 items-end overflow-hidden">
+        <div className="flex h-10 shrink-0 items-center px-2" aria-hidden="true">
+          <img src="/brand/aegis-shield-icon.webp" alt="" width={24} height={24} className="h-6 w-6" />
+        </div>
         {sessions.map(s => (
           <div key={s.id} onClick={() => onSwitchSession(s.id)} className={`flex items-center gap-3 px-6 h-8 min-w-[120px] cursor-pointer transition-all border-r border-black/40 rounded-t-md ${activeSessionId === s.id ? 'bg-[#121212] text-emerald-400 border-t-2 border-emerald-500' : 'bg-black/10 text-gray-500'}`}>
             <span className="whitespace-nowrap font-black uppercase tracking-tight text-[9px] truncate">{s.name}</span>

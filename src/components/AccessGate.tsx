@@ -100,6 +100,13 @@ const AccessGate: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   return (
     <main className="w-full h-screen flex justify-center items-center p-4 bg-[#010409] overflow-y-auto">
       <div className="w-full max-w-xl bg-[#0D1117] rounded-xl shadow-[0_0_100px_rgba(192,122,255,0.12)] border border-[#30363D] p-8 md:p-10 text-center">
+        <img
+          src="/brand/aegis-shield-icon.webp"
+          alt="Aegis Terminal shield"
+          width={128}
+          height={128}
+          className="mx-auto mb-5 h-28 w-28 md:h-32 md:w-32"
+        />
         <p className="text-xs tracking-[0.3em] text-[#C07AFF] font-bold">AEGIS TERMINAL</p>
         <h1 className="mt-3 text-2xl md:text-3xl font-bold text-[#E6EDF3]">
           Purple Team Demo — Graduates Only
@@ -152,6 +159,17 @@ const AccessGate: React.FC<{ children: React.ReactNode }> = ({ children }) => {
           >
             Start Aegis Terminal Academy — Free
           </a>
+        </div>
+
+        <div className="mt-8 flex items-center justify-center gap-2 text-xs text-[#9DA7B3]">
+          <img
+            src="/brand/catalyst-vector-icon.webp"
+            alt=""
+            width={24}
+            height={24}
+            className="h-6 w-6 rounded-sm"
+          />
+          <span>by Catalyst Vector AIA</span>
         </div>
       </div>
     </main>
