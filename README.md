@@ -114,3 +114,12 @@ The artwork below is already in this repository under `src/public/assets/` (uplo
 | Date | Change |
 | --- | --- |
 | 2026-11-25 | Added `wrangler.json` with a Cloudflare R2 bucket binding (`R2` → bucket `my-bucket`), then removed it the same day at Cecil's direction — the bucket plan was cancelled. The app continues to deploy as a static Vite build on Vercel (`vercel.json`). |
+
+## Recent changes
+
+### 2027-01-01 — Dependency patch (Dependabot PR #1, applied by hand)
+
+- **vite 6.4.3 → 6.4.5** (devDependency specifier `^6.2.0` → `^6.4.5`), **re2js 2.8.6 → 2.10.0**, **source-map-js 1.2.1 → 1.3.0** — applied by hand to `main` as the equivalent of Dependabot PR #1 ("Bump the npm_and_yarn group across 1 directory with 3 updates"); the PR itself was left open to auto-close once Dependabot sees the new lockfile.
+- **Why:** routine security/bugfix dependency update. re2js and source-map-js are transitive dependencies (not listed in `package.json`); they were picked up by regenerating `pnpm-lock.yaml`, which now resolves all three at the PR target versions. Verified with a clean `pnpm install --frozen-lockfile` (exit 0).
+- **Current status:** dependencies patched; the app itself is unchanged and still deploys as a static Vite build on Vercel (`vercel.json`).
+- **What's next:** the 11 brand/promo images are still local-only and need to be placed in the repo's root `public/assets/` (see "Asset note" above); the `aegis-logo.png` file is still pending placement there.
